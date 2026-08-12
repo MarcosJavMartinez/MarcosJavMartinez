@@ -23,9 +23,9 @@ Combino <strong>desarrollo</strong> y <strong>diseño</strong> para construir ap
 |----------|--------|---------|
 | **🗺️ Mapa Interactivo Godoy Cruz** | Recorrido web 3D del patrimonio histórico de Godoy Cruz (hasta 1950): edificios navegables, marcadores con fotos y relatos, y editor colaborativo. Mi proyecto más completo. | [🌐 Demo](https://mapa-interactivo-godoy-cruz.vercel.app) · [💻 Código](https://github.com/MarcosJavMartinez/mapaInteractivoGodoyCruz) |
 | **🎯 Back to Me** | App gamificada de seguimiento de hábitos y bienestar: registro de actividades, progreso por día/semana/mes, avatar y componente social. *En desarrollo.* | [🌐 Demo](https://back-to-me-game.vercel.app) |
-| **🎓 Aula Segura** | Plataforma para vender cursos online: promociones públicas, checkout, cuenta de alumno, videos privados y exámenes. *En desarrollo.* | 🌐 `‹pegá acá tu link de demo›` |
-| **🍽️ Margha** | Carta digital con administración de productos, promociones y seguimiento de pedidos. *En desarrollo.* | 🌐 `‹pegá acá tu link de demo›` |
-| **✨ GenStudio** | Landing page premium reutilizable: diseño responsivo, modo oscuro, carrusel de portfolio y contacto integrado. *En desarrollo.* | 🌐 `‹pegá acá tu link de demo›` |
+| **🎓 Aula Segura** | Plataforma para vender cursos online: promociones públicas, checkout, cuenta de alumno, videos privados y exámenes. *En desarrollo.* | [🌐 Demo](https://aula-segura-fawn.vercel.app/) |
+| **🍽️ Margha** | Carta digital con administración de productos, promociones y seguimiento de pedidos. *En desarrollo.* | [🌐 Demo](https://margha-menu.vercel.app/) |
+| **✨ GenStudio** | Landing page premium reutilizable: diseño responsivo, modo oscuro, carrusel de portfolio y contacto integrado. *En desarrollo.* | [🌐 Demo](https://landing-generic-ten.vercel.app/) |
 
 > 💡 Los proyectos comerciales muestran demo en vivo; el código del Mapa es público como muestra de mi trabajo.
 
