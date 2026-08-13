@@ -61,7 +61,7 @@ Combino <strong>desarrollo</strong> y <strong>diseño</strong> para construir ap
 
 ### 📫 Contacto
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcos%20J.%20Martinez-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcos-j-martinez-83a033215/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcos%20J.%20Martinez-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcos-martinez-83a033215/)
 [![Email](https://img.shields.io/badge/Email-marcos.jvr.martinez%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:marcos.jvr.martinez@gmail.com)
 
 📍 Mendoza, Godoy Cruz — Argentina
