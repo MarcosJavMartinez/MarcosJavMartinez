@@ -2,9 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:c9a227&height=200&section=header&text=Marcos%20Martinez&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Marcos Martinez" />
 
-<a href="https://github.com/MarcosJavMartinez">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=2800&pause=1200&color=C9A227&center=true&vCenter=true&width=560&lines=Desarrollador+Front-End;Three.js+%2B+React+%2B+Next.js;Full-stack+con+Node.js+%2B+Supabase;Perfil+h%C3%ADbrido%3A+dise%C3%B1o+%2B+c%C3%B3digo" alt="Typing SVG" />
-</a>
+**Desarrollador Front-End · Three.js + React + Next.js · Full-stack con Node.js + Supabase**
 
 Combino **desarrollo** y **diseño** para construir aplicaciones web donde el código se encuentra con la experiencia visual. Especializado en **JavaScript/TypeScript, React.js/Next.js y Three.js**, con capacidad full-stack (Node.js, Supabase) y base en UX/UI y creación de assets 3D.
 
@@ -42,16 +40,6 @@ Combino **desarrollo** y **diseño** para construir aplicaciones web donde el c�
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,threejs,html,css,tailwind,nodejs,supabase,git,figma,blender,ps,ai,wordpress" alt="Skills" />
-</div>
-
-<br />
-
-## 📊 Actividad
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MarcosJavMartinez&hide_border=true&theme=transparent&ring=C9A227&fire=C9A227&currStreakLabel=C9A227" width="60%" alt="Racha de contribuciones" />
-
 </div>
 
 <br />
