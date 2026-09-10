@@ -32,7 +32,7 @@ Combino **desarrollo** y **diseño** para construir aplicaciones web donde el c�
 | **🎯 Back to Me** | App gamificada de seguimiento de hábitos y bienestar: registro de actividades, progreso por día/semana/mes, avatar y componente social. *En desarrollo.* | [🌐 Demo](https://back-to-me-game.vercel.app) |
 | **✨ GenStudio** | Landing page premium reutilizable: diseño responsivo, modo oscuro, carrusel de portfolio y contacto integrado. *En desarrollo.* | [🌐 Demo](https://landing-generic-ten.vercel.app/) · [💻 Código](https://github.com/MarcosJavMartinez/landing-generic) |
 
-> 💡 Estos proyectos son plantillas adaptables que planeo licenciar a otros negocios del mismo rubro, así que mantengo el código privado salvo **GenStudio** (mi propia vidriera de ventas, pública a propósito). Puedo compartir acceso puntual a cualquier repo privado durante una entrevista técnica.
+> 💡 ElectroHogar.mza y Santería Arkangel son encargos reales para clientes reales, hoy en uso. Los mantengo privados porque además planeo adaptarlos como plantillas para licenciar a otros negocios del mismo rubro — salvo **GenStudio** (mi propia vidriera de ventas, pública a propósito). Puedo compartir acceso puntual a cualquier repo privado durante una entrevista técnica.
 
 <br />
 
